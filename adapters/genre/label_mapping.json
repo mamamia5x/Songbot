@@ -1,0 +1,34 @@
+{
+  "id2label": {
+    "0": "Blues",
+    "1": "Country",
+    "2": "Electronic",
+    "3": "Folk",
+    "4": "Funk",
+    "5": "Gospel",
+    "6": "Hip Hop",
+    "7": "Jazz",
+    "8": "Metal",
+    "9": "Pop",
+    "10": "Punk",
+    "11": "R&B / Soul",
+    "12": "Reggae",
+    "13": "Rock"
+  },
+  "label2id": {
+    "Blues": 0,
+    "Country": 1,
+    "Electronic": 2,
+    "Folk": 3,
+    "Funk": 4,
+    "Gospel": 5,
+    "Hip Hop": 6,
+    "Jazz": 7,
+    "Metal": 8,
+    "Pop": 9,
+    "Punk": 10,
+    "R&B / Soul": 11,
+    "Reggae": 12,
+    "Rock": 13
+  }
+}

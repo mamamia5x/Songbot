@@ -1,0 +1,12 @@
+torch
+transformers
+datasets
+peft
+accelerate
+scikit-learn
+numpy
+pandas
+tqdm
+fastapi
+uvicorn
+pydantic
