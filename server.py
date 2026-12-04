@@ -44,17 +44,23 @@ def load_lora_task(task_name: str):
     return model.to(device).eval()
 
 
+HUB_FULL_REPOS = {
+    "genre": "mamamia5x/songbot-genre",
+    "decade": "mamamia5x/songbot-decade",
+}
+
 def load_full_task(task_name: str):
     full_path = FULL_GENRE_DIR if task_name == "genre" else FULL_DECADE_DIR
-    if not full_path.exists():
+    source = str(full_path) if full_path.exists() else HUB_FULL_REPOS[task_name]
+
+    try:
+        return (
+            AutoModelForSequenceClassification.from_pretrained(source)
+            .to(device)
+            .eval()
+        )
+    except Exception:
         return None
-
-    return (
-        AutoModelForSequenceClassification.from_pretrained(str(full_path))
-        .to(device)
-        .eval()
-    )
-
 
 tokenizer = AutoTokenizer.from_pretrained(BASE_CHECKPOINT)
 
